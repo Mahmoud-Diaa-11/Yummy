@@ -1,0 +1,152 @@
+/*Start Global Style */
+:root {
+  --main-background: #0d0d0d;
+}
+body {
+  background-color: var(--main-background);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: var(--main-background);
+}
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+a:hover {
+  color: #ffffff !important;
+}
+i {
+  cursor: pointer;
+}
+p {
+  margin: 0;
+}
+section {
+  min-height: 100vh;
+}
+/* End Global Style */
+
+/* Start Navbar Style */
+nav {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  z-index: 1000;
+}
+nav .left-nav {
+  color: #ffffff;
+  background-color: var(--main-background);
+  transition: all 0.6s;
+}
+nav .right-nav {
+  color: var(--main-background);
+  background-color: #ffffff;
+  z-index: 1100;
+  transition: all 0.6s;
+}
+nav .right-nav img {
+  width: 50px;
+}
+nav .left-nav ul li.nav-links {
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.7s;
+}
+/* End Navbar Style */
+
+/* Start Main Style */
+main .image {
+  position: relative;
+  cursor: pointer;
+}
+main .layer {
+  position: absolute;
+  inset: 0;
+  background-color: #ffffffc2;
+  top: 150%;
+  transition: top 0.6s;
+}
+main .image:hover .layer {
+  top: 0;
+}
+/* End Main Style */
+
+/* Start Search Style */
+.home input,
+.home input:focus {
+  background-color: transparent;
+  color: #ffffff;
+}
+/* End Search Style */
+
+/* Start Area Style */
+.area-content,
+.ingredients-content {
+  cursor: pointer;
+}
+/* End Area Style */
+
+/* Start Details Style */
+.details ul li {
+  background-color: #cff4fc;
+  color: #055160;
+}
+.tags li {
+  background-color: #f8d7da !important;
+  color: #b54229 !important;
+}
+/* End Details Style */
+
+/* Start Spinner Style */
+.spinner {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  z-index: 999999;
+}
+.loader {
+  position: relative;
+  width: 164px;
+  height: 164px;
+  border-radius: 50%;
+  animation: rotate 0.75s linear infinite;
+}
+.loader::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 40px;
+  border: 1px solid #ff3d00;
+  border-width: 12px 2px 7px;
+  border-radius: 2px 2px 1px 1px;
+  box-sizing: border-box;
+  transform: rotate(45deg) translate(24px, -10px);
+  background-image: linear-gradient(#ff3d00 20px, transparent 0),
+    linear-gradient(#ff3d00 30px, transparent 0),
+    linear-gradient(#ff3d00 30px, transparent 0);
+  background-size: 10px 12px, 1px 30px, 1px 30px;
+  background-repeat: no-repeat;
+  background-position: center, 12px 0px, 3px 0px;
+}
+.loader::after {
+  content: "";
+  position: absolute;
+  height: 4px;
+  width: 4px;
+  left: 20px;
+  top: 47px;
+  border-radius: 50%;
+  color: #fff;
+  box-shadow: -4px 7px 2px, -7px 16px 3px 1px, -11px 24px 4px 1px,
+    -6px 24px 4px 1px, -14px 35px 6px 2px, -5px 36px 8px 2px, -5px 45px 8px 2px,
+    -14px 49px 8px 2px, 6px 60px 11px 1px, -11px 66px 11px 1px, 11px 75px 13px,
+    -1px 82px 15px;
+}
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* End Spinner Style */
